@@ -321,3 +321,18 @@ footer{
 .liste_reseaux a:hover {
     color: #C1C757;
 }
+/* map */
+.map {
+    display: block;
+    position: relative;
+    justify-content: center;
+    width: 50%;
+    height: 450px;
+    overflow: hidden;
+    min-height: 100vh;
+}
+.map #map { 
+    display: block;
+    width: 100%;
+    height: 450px;
+ }

@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ma page HTML</title>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-
+    <script src="https://cdn.maptiler.com/maptiler-sdk-js/v4.1.0/maptiler-sdk.umd.min.js"></script>
+    <link href="https://cdn.maptiler.com/maptiler-sdk-js/v4.1.0/maptiler-sdk.css" rel="stylesheet" />
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -151,7 +152,9 @@
                     <input type="text" id="subject" name="subject" placeholder="Votre objet" required>
                     <label for="message">Message<span>*</span></label>
                     <textarea name="message" id="message" rows="3" maxlength="200" placeholder="Votre message" required></textarea>
+                    <p id="status_message"></p>
                     <button type="submit" class="bouton" id="btn-envoyer">Envoyer</button>
+                    
                 </form>
                 <script type="text/javascript"
                 src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
@@ -164,6 +167,17 @@
                 <img src="images/images-removebg-preview.png" alt="image_illustree">
             </section>
         </div>
+        <div class="map">
+             <div id="map"></div>
+        </div>
+       
+        <script>
+            maptilersdk.config.apiKey = 'bj9DUGylTpx2w2VPzQnn';
+            const map = new maptilersdk.Map({
+            container: 'map', 
+            style: maptilersdk.MapStyle.STREETS,
+            });
+        </script>
     </main>
 
     <footer>
