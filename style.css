@@ -8,21 +8,30 @@ body {
     display: flex;
     flex-direction: column;
     background-color: white;
-    background-repeat: no-repeat;
+    background-repeat: repeat;
     font-family: 'Arial', sans-serif;
-    
-}
-html, body {
     background-image: url(images/texture.jpg);
-    background-size: cover;
     background-position: center;
+}
 
+#reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out; 
+}
+
+#reveal.active {
+  opacity: 1;
+  transform: translateY(0);
 }
 header {
     display: flex;
     justify-content: space-between;
     background-color: #252424;
     padding: 5px;
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
 }
 header .logo {
     font-family: 'Lobster', sans-serif;
@@ -30,12 +39,12 @@ header .logo {
     font-size: 40px;
     text-decoration: none;
     color: #C1C757;
-    padding: 20px;
+    padding: 5px;
 }
 header ul {
     list-style-type: none;
     display: flex;
-    padding: 0px 5px;
+    padding: 15px;
     right: 0;
     top: 10%;
     position: absolute;
